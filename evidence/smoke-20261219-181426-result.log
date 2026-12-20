@@ -1,0 +1,10 @@
+POST /metrics: принято 51 событие, статус 202
+Результат анализа:
+{"metric":{"timestamp":"2026-12-19T15:14:31Z","cpu":90,"rps":900},"samples":50,"ready":true,"cpu":{"average":50,"sigma":1,"z_score":40,"anomaly":true},"rps":{"average":500,"sigma":10,"z_score":40,"anomaly":true}}
+GET /analyze: окно заполнено, аномалии обнаружены. Повторный ответ совпадает.
+Счётчики Prometheus:
+telemetry_anomalies_total 0
+telemetry_cache_reads_total{result="hit"} 1
+telemetry_events_total 25
+telemetry_http_requests_total{code="200",endpoint="analyze"} 1
+telemetry_http_requests_total{code="202",endpoint="ingest"} 25

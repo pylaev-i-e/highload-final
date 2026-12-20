@@ -1,0 +1,24 @@
+File: telemetry
+Build ID: e702353950cde1a676b86c710c8128c090963a12
+Type: cpu
+Time: 2026-12-19 18:30:19 MSK
+Duration: 30s, Total samples = 8.35s (27.83%)
+Showing nodes accounting for 6.38s, 76.41% of 8.35s total
+Dropped 294 nodes (cum <= 0.04s)
+Showing top 15 nodes out of 169
+      flat  flat%   sum%        cum   cum%
+     1.79s 21.44% 21.44%      1.79s 21.44%  internal/runtime/syscall/linux.Syscall6
+     1.63s 19.52% 40.96%      1.63s 19.52%  runtime.nanotime (inline)
+     1.31s 15.69% 56.65%      1.31s 15.69%  time.runtimeNow
+     0.95s 11.38% 68.02%      0.95s 11.38%  runtime.futex
+     0.15s  1.80% 69.82%      0.27s  3.23%  encoding/json.checkValid
+     0.10s  1.20% 71.02%      0.76s  9.10%  encoding/json.(*decodeState).object
+     0.07s  0.84% 71.86%      0.08s  0.96%  encoding/json.(*decodeState).rescanLiteral
+     0.07s  0.84% 72.69%      0.07s  0.84%  internal/strconv.readFloat
+     0.06s  0.72% 73.41%      0.06s  0.72%  runtime.memclrNoHeapPointers
+     0.06s  0.72% 74.13%      0.06s  0.72%  runtime.nextFreeFast (inline)
+     0.05s   0.6% 74.73%      0.05s   0.6%  runtime.write1
+     0.04s  0.48% 75.21%      0.08s  0.96%  encoding/json.unquoteBytes
+     0.04s  0.48% 75.69%      0.07s  0.84%  runtime.tryDeferToSpanScan
+     0.03s  0.36% 76.05%      0.64s  7.66%  bufio.(*Reader).fill
+     0.03s  0.36% 76.41%      0.09s  1.08%  runtime.growslice

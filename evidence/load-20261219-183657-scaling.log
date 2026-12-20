@@ -1,0 +1,162 @@
+2026-12-19 18:36:57 +0300
+NAME        REFERENCE              TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 2%/70%   2         5         5          27m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   3m           11Mi            
+telemetry-59bdbfb697-67nj4   3m           10Mi            
+telemetry-59bdbfb697-gddxt   2m           12Mi            
+telemetry-59bdbfb697-n5pfz   3m           12Mi            
+telemetry-59bdbfb697-s7scj   3m           11Mi            
+2026-12-19 18:37:08 +0300
+NAME        REFERENCE              TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 2%/70%   2         5         5          28m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   3m           11Mi            
+telemetry-59bdbfb697-67nj4   2m           11Mi            
+telemetry-59bdbfb697-gddxt   2m           14Mi            
+telemetry-59bdbfb697-n5pfz   2m           14Mi            
+telemetry-59bdbfb697-s7scj   2m           12Mi            
+2026-12-19 18:37:18 +0300
+NAME        REFERENCE              TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 2%/70%   2         5         5          28m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   3m           11Mi            
+telemetry-59bdbfb697-67nj4   2m           11Mi            
+telemetry-59bdbfb697-gddxt   2m           14Mi            
+telemetry-59bdbfb697-n5pfz   2m           14Mi            
+telemetry-59bdbfb697-s7scj   2m           12Mi            
+2026-12-19 18:37:29 +0300
+NAME        REFERENCE              TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 2%/70%   2         5         5          28m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   3m           11Mi            
+telemetry-59bdbfb697-67nj4   2m           11Mi            
+telemetry-59bdbfb697-gddxt   2m           14Mi            
+telemetry-59bdbfb697-n5pfz   2m           14Mi            
+telemetry-59bdbfb697-s7scj   2m           12Mi            
+2026-12-19 18:37:39 +0300
+NAME        REFERENCE              TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 2%/70%   2         5         5          28m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   3m           11Mi            
+telemetry-59bdbfb697-67nj4   2m           11Mi            
+telemetry-59bdbfb697-gddxt   2m           14Mi            
+telemetry-59bdbfb697-n5pfz   2m           14Mi            
+telemetry-59bdbfb697-s7scj   2m           12Mi            
+2026-12-19 18:37:49 +0300
+NAME        REFERENCE              TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 2%/70%   2         5         5          28m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   3m           11Mi            
+telemetry-59bdbfb697-67nj4   2m           11Mi            
+telemetry-59bdbfb697-gddxt   2m           14Mi            
+telemetry-59bdbfb697-n5pfz   2m           14Mi            
+telemetry-59bdbfb697-s7scj   2m           12Mi            
+2026-12-19 18:38:00 +0300
+NAME        REFERENCE              TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 2%/70%   2         5         5          28m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   190m         8Mi             
+telemetry-59bdbfb697-67nj4   194m         9Mi             
+telemetry-59bdbfb697-gddxt   210m         10Mi            
+telemetry-59bdbfb697-n5pfz   196m         10Mi            
+telemetry-59bdbfb697-s7scj   187m         9Mi             
+2026-12-19 18:38:10 +0300
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 195%/70%   2         5         5          29m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   190m         8Mi             
+telemetry-59bdbfb697-67nj4   194m         9Mi             
+telemetry-59bdbfb697-gddxt   210m         10Mi            
+telemetry-59bdbfb697-n5pfz   196m         10Mi            
+telemetry-59bdbfb697-s7scj   187m         9Mi             
+2026-12-19 18:38:21 +0300
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 195%/70%   2         5         5          29m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   190m         8Mi             
+telemetry-59bdbfb697-67nj4   194m         9Mi             
+telemetry-59bdbfb697-gddxt   210m         10Mi            
+telemetry-59bdbfb697-n5pfz   196m         10Mi            
+telemetry-59bdbfb697-s7scj   187m         9Mi             
+2026-12-19 18:38:31 +0300
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 195%/70%   2         5         5          29m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   190m         8Mi             
+telemetry-59bdbfb697-67nj4   194m         9Mi             
+telemetry-59bdbfb697-gddxt   210m         10Mi            
+telemetry-59bdbfb697-n5pfz   196m         10Mi            
+telemetry-59bdbfb697-s7scj   187m         9Mi             
+2026-12-19 18:38:42 +0300
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 195%/70%   2         5         5          29m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   190m         8Mi             
+telemetry-59bdbfb697-67nj4   194m         9Mi             
+telemetry-59bdbfb697-gddxt   210m         10Mi            
+telemetry-59bdbfb697-n5pfz   196m         10Mi            
+telemetry-59bdbfb697-s7scj   187m         9Mi             
+2026-12-19 18:38:52 +0300
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 195%/70%   2         5         5          29m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   190m         8Mi             
+telemetry-59bdbfb697-67nj4   194m         9Mi             
+telemetry-59bdbfb697-gddxt   210m         10Mi            
+telemetry-59bdbfb697-n5pfz   196m         10Mi            
+telemetry-59bdbfb697-s7scj   187m         9Mi             
+2026-12-19 18:39:03 +0300
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 195%/70%   2         5         5          29m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   258m         9Mi             
+telemetry-59bdbfb697-67nj4   261m         8Mi             
+telemetry-59bdbfb697-gddxt   265m         10Mi            
+telemetry-59bdbfb697-n5pfz   266m         10Mi            
+telemetry-59bdbfb697-s7scj   265m         9Mi             
+2026-12-19 18:39:13 +0300
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 263%/70%   2         5         5          30m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   258m         9Mi             
+telemetry-59bdbfb697-67nj4   261m         8Mi             
+telemetry-59bdbfb697-gddxt   265m         10Mi            
+telemetry-59bdbfb697-n5pfz   266m         10Mi            
+telemetry-59bdbfb697-s7scj   265m         9Mi             
+2026-12-19 18:39:24 +0300
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 263%/70%   2         5         5          30m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   258m         9Mi             
+telemetry-59bdbfb697-67nj4   261m         8Mi             
+telemetry-59bdbfb697-gddxt   265m         10Mi            
+telemetry-59bdbfb697-n5pfz   266m         10Mi            
+telemetry-59bdbfb697-s7scj   265m         9Mi             
+2026-12-19 18:39:34 +0300
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 263%/70%   2         5         5          30m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   258m         9Mi             
+telemetry-59bdbfb697-67nj4   261m         8Mi             
+telemetry-59bdbfb697-gddxt   265m         10Mi            
+telemetry-59bdbfb697-n5pfz   266m         10Mi            
+telemetry-59bdbfb697-s7scj   265m         9Mi             
+2026-12-19 18:39:45 +0300
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 263%/70%   2         5         5          30m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   258m         9Mi             
+telemetry-59bdbfb697-67nj4   261m         8Mi             
+telemetry-59bdbfb697-gddxt   265m         10Mi            
+telemetry-59bdbfb697-n5pfz   266m         10Mi            
+telemetry-59bdbfb697-s7scj   265m         9Mi             
+2026-12-19 18:39:55 +0300
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 263%/70%   2         5         5          30m
+NAME                         CPU(cores)   MEMORY(bytes)   
+telemetry-59bdbfb697-52cnz   258m         9Mi             
+telemetry-59bdbfb697-67nj4   261m         8Mi             
+telemetry-59bdbfb697-gddxt   265m         10Mi            
+telemetry-59bdbfb697-n5pfz   266m         10Mi            
+telemetry-59bdbfb697-s7scj   265m         9Mi             

@@ -1,0 +1,22 @@
+architecture: standalone
+master:
+  kind: Deployment
+  persistence:
+    enabled: false
+  resources:
+    requests:
+      cpu: 100m
+      memory: 32Mi
+    limits:
+      memory: 160Mi
+commonConfiguration: |-
+  appendonly no
+  save ""
+  maxmemory 64mb
+  maxmemory-policy volatile-lru
+global:
+  security:
+    allowInsecureImages: true
+image:
+  repository: bitnamilegacy/redis
+  tag: "8.2.1"

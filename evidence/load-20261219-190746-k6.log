@@ -1,0 +1,400 @@
+container "k6" in pod "load-20261219-190746-7n6gq" is waiting to start: ContainerCreating
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: /test/test.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 256 max VUs, 2m5s max duration (incl. graceful stop):
+              * telemetry: 500.00 iterations/s for 2m0s (maxVUs: 128-256, gracefulStop: 5s)
+
+
+running (0m01.0s), 001/128 VUs, 488 complete and 0 interrupted iterations
+telemetry   [   1% ] 001/128 VUs  0m01.0s/2m0s  500.00 iters/s
+
+running (0m02.0s), 002/128 VUs, 987 complete and 0 interrupted iterations
+telemetry   [   2% ] 002/128 VUs  0m02.0s/2m0s  500.00 iters/s
+
+running (0m03.0s), 001/128 VUs, 1488 complete and 0 interrupted iterations
+telemetry   [   2% ] 001/128 VUs  0m03.0s/2m0s  500.00 iters/s
+
+running (0m04.0s), 001/128 VUs, 1988 complete and 0 interrupted iterations
+telemetry   [   3% ] 001/128 VUs  0m04.0s/2m0s  500.00 iters/s
+
+running (0m05.0s), 001/128 VUs, 2488 complete and 0 interrupted iterations
+telemetry   [   4% ] 001/128 VUs  0m05.0s/2m0s  500.00 iters/s
+
+running (0m06.0s), 001/128 VUs, 2988 complete and 0 interrupted iterations
+telemetry   [   5% ] 001/128 VUs  0m06.0s/2m0s  500.00 iters/s
+
+running (0m07.0s), 002/128 VUs, 3487 complete and 0 interrupted iterations
+telemetry   [   6% ] 001/128 VUs  0m07.0s/2m0s  500.00 iters/s
+
+running (0m08.0s), 001/128 VUs, 3988 complete and 0 interrupted iterations
+telemetry   [   7% ] 001/128 VUs  0m08.0s/2m0s  500.00 iters/s
+
+running (0m09.0s), 001/128 VUs, 4488 complete and 0 interrupted iterations
+telemetry   [   7% ] 001/128 VUs  0m09.0s/2m0s  500.00 iters/s
+
+running (0m10.0s), 001/128 VUs, 4988 complete and 0 interrupted iterations
+telemetry   [   8% ] 001/128 VUs  0m10.0s/2m0s  500.00 iters/s
+
+running (0m11.0s), 001/128 VUs, 5488 complete and 0 interrupted iterations
+telemetry   [   9% ] 001/128 VUs  0m11.0s/2m0s  500.00 iters/s
+
+running (0m12.0s), 002/128 VUs, 5986 complete and 0 interrupted iterations
+telemetry   [  10% ] 002/128 VUs  0m12.0s/2m0s  500.00 iters/s
+
+running (0m13.0s), 001/128 VUs, 6488 complete and 0 interrupted iterations
+telemetry   [  11% ] 001/128 VUs  0m13.0s/2m0s  500.00 iters/s
+
+running (0m14.0s), 004/128 VUs, 6985 complete and 0 interrupted iterations
+telemetry   [  12% ] 004/128 VUs  0m14.0s/2m0s  500.00 iters/s
+
+running (0m15.0s), 001/128 VUs, 7488 complete and 0 interrupted iterations
+telemetry   [  12% ] 001/128 VUs  0m15.0s/2m0s  500.00 iters/s
+
+running (0m16.0s), 001/128 VUs, 7988 complete and 0 interrupted iterations
+telemetry   [  13% ] 001/128 VUs  0m16.0s/2m0s  500.00 iters/s
+
+running (0m17.0s), 001/128 VUs, 8488 complete and 0 interrupted iterations
+telemetry   [  14% ] 001/128 VUs  0m17.0s/2m0s  500.00 iters/s
+
+running (0m17.9s), 001/128 VUs, 8988 complete and 0 interrupted iterations
+telemetry   [  15% ] 001/128 VUs  0m18.0s/2m0s  500.00 iters/s
+
+running (0m18.9s), 000/128 VUs, 9488 complete and 0 interrupted iterations
+telemetry   [  16% ] 000/128 VUs  0m19.0s/2m0s  500.00 iters/s
+
+running (0m19.9s), 001/128 VUs, 9988 complete and 0 interrupted iterations
+telemetry   [  17% ] 001/128 VUs  0m20.0s/2m0s  500.00 iters/s
+
+running (0m20.9s), 001/128 VUs, 10488 complete and 0 interrupted iterations
+telemetry   [  17% ] 001/128 VUs  0m21.0s/2m0s  500.00 iters/s
+
+running (0m21.9s), 001/128 VUs, 10988 complete and 0 interrupted iterations
+telemetry   [  18% ] 001/128 VUs  0m22.0s/2m0s  500.00 iters/s
+
+running (0m22.9s), 001/128 VUs, 11488 complete and 0 interrupted iterations
+telemetry   [  19% ] 001/128 VUs  0m23.0s/2m0s  500.00 iters/s
+
+running (0m23.9s), 001/128 VUs, 11988 complete and 0 interrupted iterations
+telemetry   [  20% ] 001/128 VUs  0m24.0s/2m0s  500.00 iters/s
+
+running (0m24.9s), 002/128 VUs, 12487 complete and 0 interrupted iterations
+telemetry   [  21% ] 002/128 VUs  0m25.0s/2m0s  500.00 iters/s
+
+running (0m25.9s), 001/128 VUs, 12988 complete and 0 interrupted iterations
+telemetry   [  22% ] 001/128 VUs  0m26.0s/2m0s  500.00 iters/s
+
+running (0m26.9s), 001/128 VUs, 13488 complete and 0 interrupted iterations
+telemetry   [  22% ] 001/128 VUs  0m27.0s/2m0s  500.00 iters/s
+
+running (0m27.9s), 001/128 VUs, 13988 complete and 0 interrupted iterations
+telemetry   [  23% ] 001/128 VUs  0m28.0s/2m0s  500.00 iters/s
+
+running (0m28.9s), 001/128 VUs, 14488 complete and 0 interrupted iterations
+telemetry   [  24% ] 001/128 VUs  0m29.0s/2m0s  500.00 iters/s
+
+running (0m29.9s), 001/128 VUs, 14988 complete and 0 interrupted iterations
+telemetry   [  25% ] 001/128 VUs  0m30.0s/2m0s  500.00 iters/s
+
+running (0m30.9s), 001/128 VUs, 15488 complete and 0 interrupted iterations
+telemetry   [  26% ] 001/128 VUs  0m31.0s/2m0s  500.00 iters/s
+
+running (0m31.9s), 001/128 VUs, 15988 complete and 0 interrupted iterations
+telemetry   [  27% ] 001/128 VUs  0m32.0s/2m0s  500.00 iters/s
+
+running (0m32.9s), 001/128 VUs, 16488 complete and 0 interrupted iterations
+telemetry   [  27% ] 001/128 VUs  0m33.0s/2m0s  500.00 iters/s
+
+running (0m33.9s), 001/128 VUs, 16987 complete and 0 interrupted iterations
+telemetry   [  28% ] 001/128 VUs  0m34.0s/2m0s  500.00 iters/s
+
+running (0m34.9s), 001/128 VUs, 17488 complete and 0 interrupted iterations
+telemetry   [  29% ] 001/128 VUs  0m35.0s/2m0s  500.00 iters/s
+
+running (0m35.9s), 002/128 VUs, 17987 complete and 0 interrupted iterations
+telemetry   [  30% ] 002/128 VUs  0m36.0s/2m0s  500.00 iters/s
+
+running (0m36.9s), 001/128 VUs, 18488 complete and 0 interrupted iterations
+telemetry   [  31% ] 001/128 VUs  0m37.0s/2m0s  500.00 iters/s
+
+running (0m37.9s), 002/128 VUs, 18987 complete and 0 interrupted iterations
+telemetry   [  32% ] 002/128 VUs  0m38.0s/2m0s  500.00 iters/s
+
+running (0m38.9s), 001/128 VUs, 19488 complete and 0 interrupted iterations
+telemetry   [  32% ] 001/128 VUs  0m39.0s/2m0s  500.00 iters/s
+
+running (0m39.9s), 001/128 VUs, 19987 complete and 0 interrupted iterations
+telemetry   [  33% ] 000/128 VUs  0m40.0s/2m0s  500.00 iters/s
+
+running (0m40.9s), 001/128 VUs, 20488 complete and 0 interrupted iterations
+telemetry   [  34% ] 001/128 VUs  0m41.0s/2m0s  500.00 iters/s
+
+running (0m41.9s), 001/128 VUs, 20988 complete and 0 interrupted iterations
+telemetry   [  35% ] 001/128 VUs  0m42.0s/2m0s  500.00 iters/s
+
+running (0m42.9s), 001/128 VUs, 21488 complete and 0 interrupted iterations
+telemetry   [  36% ] 001/128 VUs  0m43.0s/2m0s  500.00 iters/s
+
+running (0m43.9s), 001/128 VUs, 21988 complete and 0 interrupted iterations
+telemetry   [  37% ] 001/128 VUs  0m44.0s/2m0s  500.00 iters/s
+
+running (0m44.9s), 001/128 VUs, 22488 complete and 0 interrupted iterations
+telemetry   [  37% ] 001/128 VUs  0m45.0s/2m0s  500.00 iters/s
+
+running (0m45.9s), 002/128 VUs, 22987 complete and 0 interrupted iterations
+telemetry   [  38% ] 002/128 VUs  0m46.0s/2m0s  500.00 iters/s
+
+running (0m46.9s), 001/128 VUs, 23488 complete and 0 interrupted iterations
+telemetry   [  39% ] 001/128 VUs  0m47.0s/2m0s  500.00 iters/s
+
+running (0m47.9s), 001/128 VUs, 23988 complete and 0 interrupted iterations
+telemetry   [  40% ] 001/128 VUs  0m48.0s/2m0s  500.00 iters/s
+
+running (0m48.9s), 001/128 VUs, 24488 complete and 0 interrupted iterations
+telemetry   [  41% ] 001/128 VUs  0m49.0s/2m0s  500.00 iters/s
+
+running (0m49.9s), 001/128 VUs, 24988 complete and 0 interrupted iterations
+telemetry   [  42% ] 001/128 VUs  0m50.0s/2m0s  500.00 iters/s
+
+running (0m50.9s), 001/128 VUs, 25488 complete and 0 interrupted iterations
+telemetry   [  42% ] 001/128 VUs  0m51.0s/2m0s  500.00 iters/s
+
+running (0m51.9s), 001/128 VUs, 25988 complete and 0 interrupted iterations
+telemetry   [  43% ] 001/128 VUs  0m52.0s/2m0s  500.00 iters/s
+
+running (0m52.9s), 001/128 VUs, 26488 complete and 0 interrupted iterations
+telemetry   [  44% ] 001/128 VUs  0m53.0s/2m0s  500.00 iters/s
+
+running (0m53.9s), 001/128 VUs, 26988 complete and 0 interrupted iterations
+telemetry   [  45% ] 001/128 VUs  0m54.0s/2m0s  500.00 iters/s
+
+running (0m54.9s), 001/128 VUs, 27488 complete and 0 interrupted iterations
+telemetry   [  46% ] 001/128 VUs  0m55.0s/2m0s  500.00 iters/s
+
+running (0m55.9s), 000/128 VUs, 27988 complete and 0 interrupted iterations
+telemetry   [  47% ] 000/128 VUs  0m56.0s/2m0s  500.00 iters/s
+
+running (0m56.9s), 001/128 VUs, 28488 complete and 0 interrupted iterations
+telemetry   [  47% ] 001/128 VUs  0m57.0s/2m0s  500.00 iters/s
+
+running (0m57.9s), 001/128 VUs, 28988 complete and 0 interrupted iterations
+telemetry   [  48% ] 001/128 VUs  0m58.0s/2m0s  500.00 iters/s
+
+running (0m58.9s), 001/128 VUs, 29488 complete and 0 interrupted iterations
+telemetry   [  49% ] 001/128 VUs  0m59.0s/2m0s  500.00 iters/s
+
+running (0m59.9s), 001/128 VUs, 29988 complete and 0 interrupted iterations
+telemetry   [  50% ] 001/128 VUs  1m00.0s/2m0s  500.00 iters/s
+
+running (1m00.9s), 000/128 VUs, 30488 complete and 0 interrupted iterations
+telemetry   [  51% ] 000/128 VUs  1m01.0s/2m0s  500.00 iters/s
+
+running (1m01.9s), 001/128 VUs, 30988 complete and 0 interrupted iterations
+telemetry   [  52% ] 001/128 VUs  1m02.0s/2m0s  500.00 iters/s
+
+running (1m02.9s), 000/128 VUs, 31488 complete and 0 interrupted iterations
+telemetry   [  52% ] 000/128 VUs  1m03.0s/2m0s  500.00 iters/s
+
+running (1m03.9s), 001/128 VUs, 31988 complete and 0 interrupted iterations
+telemetry   [  53% ] 001/128 VUs  1m04.0s/2m0s  500.00 iters/s
+
+running (1m04.9s), 001/128 VUs, 32488 complete and 0 interrupted iterations
+telemetry   [  54% ] 001/128 VUs  1m05.0s/2m0s  500.00 iters/s
+
+running (1m05.9s), 001/128 VUs, 32988 complete and 0 interrupted iterations
+telemetry   [  55% ] 001/128 VUs  1m06.0s/2m0s  500.00 iters/s
+
+running (1m06.9s), 001/128 VUs, 33488 complete and 0 interrupted iterations
+telemetry   [  56% ] 001/128 VUs  1m07.0s/2m0s  500.00 iters/s
+
+running (1m07.9s), 001/128 VUs, 33988 complete and 0 interrupted iterations
+telemetry   [  57% ] 001/128 VUs  1m08.0s/2m0s  500.00 iters/s
+
+running (1m08.9s), 001/128 VUs, 34488 complete and 0 interrupted iterations
+telemetry   [  57% ] 001/128 VUs  1m09.0s/2m0s  500.00 iters/s
+
+running (1m09.9s), 000/128 VUs, 34988 complete and 0 interrupted iterations
+telemetry   [  58% ] 000/128 VUs  1m10.0s/2m0s  500.00 iters/s
+
+running (1m10.9s), 001/128 VUs, 35488 complete and 0 interrupted iterations
+telemetry   [  59% ] 001/128 VUs  1m11.0s/2m0s  500.00 iters/s
+
+running (1m11.9s), 001/128 VUs, 35988 complete and 0 interrupted iterations
+telemetry   [  60% ] 001/128 VUs  1m12.0s/2m0s  500.00 iters/s
+
+running (1m12.9s), 001/128 VUs, 36488 complete and 0 interrupted iterations
+telemetry   [  61% ] 001/128 VUs  1m13.0s/2m0s  500.00 iters/s
+
+running (1m13.9s), 001/128 VUs, 36988 complete and 0 interrupted iterations
+telemetry   [  62% ] 001/128 VUs  1m14.0s/2m0s  500.00 iters/s
+
+running (1m14.9s), 002/128 VUs, 37487 complete and 0 interrupted iterations
+telemetry   [  62% ] 002/128 VUs  1m15.0s/2m0s  500.00 iters/s
+
+running (1m15.9s), 001/128 VUs, 37988 complete and 0 interrupted iterations
+telemetry   [  63% ] 001/128 VUs  1m16.0s/2m0s  500.00 iters/s
+
+running (1m16.9s), 002/128 VUs, 38487 complete and 0 interrupted iterations
+telemetry   [  64% ] 002/128 VUs  1m17.0s/2m0s  500.00 iters/s
+
+running (1m17.9s), 001/128 VUs, 38988 complete and 0 interrupted iterations
+telemetry   [  65% ] 001/128 VUs  1m18.0s/2m0s  500.00 iters/s
+
+running (1m18.9s), 001/128 VUs, 39488 complete and 0 interrupted iterations
+telemetry   [  66% ] 001/128 VUs  1m19.0s/2m0s  500.00 iters/s
+
+running (1m19.9s), 001/128 VUs, 39988 complete and 0 interrupted iterations
+telemetry   [  67% ] 001/128 VUs  1m20.0s/2m0s  500.00 iters/s
+
+running (1m20.9s), 001/128 VUs, 40488 complete and 0 interrupted iterations
+telemetry   [  67% ] 001/128 VUs  1m21.0s/2m0s  500.00 iters/s
+
+running (1m21.9s), 001/128 VUs, 40988 complete and 0 interrupted iterations
+telemetry   [  68% ] 001/128 VUs  1m22.0s/2m0s  500.00 iters/s
+
+running (1m22.9s), 001/128 VUs, 41488 complete and 0 interrupted iterations
+telemetry   [  69% ] 001/128 VUs  1m23.0s/2m0s  500.00 iters/s
+
+running (1m23.9s), 001/128 VUs, 41988 complete and 0 interrupted iterations
+telemetry   [  70% ] 001/128 VUs  1m24.0s/2m0s  500.00 iters/s
+
+running (1m24.9s), 001/128 VUs, 42488 complete and 0 interrupted iterations
+telemetry   [  71% ] 001/128 VUs  1m25.0s/2m0s  500.00 iters/s
+
+running (1m25.9s), 000/128 VUs, 42988 complete and 0 interrupted iterations
+telemetry   [  72% ] 000/128 VUs  1m26.0s/2m0s  500.00 iters/s
+
+running (1m26.9s), 001/128 VUs, 43488 complete and 0 interrupted iterations
+telemetry   [  72% ] 001/128 VUs  1m27.0s/2m0s  500.00 iters/s
+
+running (1m27.9s), 001/128 VUs, 43988 complete and 0 interrupted iterations
+telemetry   [  73% ] 001/128 VUs  1m28.0s/2m0s  500.00 iters/s
+
+running (1m28.9s), 001/128 VUs, 44488 complete and 0 interrupted iterations
+telemetry   [  74% ] 001/128 VUs  1m29.0s/2m0s  500.00 iters/s
+
+running (1m29.9s), 001/128 VUs, 44988 complete and 0 interrupted iterations
+telemetry   [  75% ] 001/128 VUs  1m30.0s/2m0s  500.00 iters/s
+
+running (1m30.9s), 002/128 VUs, 45487 complete and 0 interrupted iterations
+telemetry   [  76% ] 002/128 VUs  1m31.0s/2m0s  500.00 iters/s
+
+running (1m31.9s), 001/128 VUs, 45988 complete and 0 interrupted iterations
+telemetry   [  77% ] 001/128 VUs  1m32.0s/2m0s  500.00 iters/s
+
+running (1m32.9s), 001/128 VUs, 46488 complete and 0 interrupted iterations
+telemetry   [  77% ] 001/128 VUs  1m33.0s/2m0s  500.00 iters/s
+
+running (1m33.9s), 001/128 VUs, 46988 complete and 0 interrupted iterations
+telemetry   [  78% ] 001/128 VUs  1m34.0s/2m0s  500.00 iters/s
+
+running (1m34.9s), 001/128 VUs, 47488 complete and 0 interrupted iterations
+telemetry   [  79% ] 001/128 VUs  1m35.0s/2m0s  500.00 iters/s
+
+running (1m35.9s), 001/128 VUs, 47988 complete and 0 interrupted iterations
+telemetry   [  80% ] 001/128 VUs  1m36.0s/2m0s  500.00 iters/s
+
+running (1m36.9s), 001/128 VUs, 48488 complete and 0 interrupted iterations
+telemetry   [  81% ] 001/128 VUs  1m37.0s/2m0s  500.00 iters/s
+
+running (1m37.9s), 001/128 VUs, 48988 complete and 0 interrupted iterations
+telemetry   [  82% ] 001/128 VUs  1m38.0s/2m0s  500.00 iters/s
+
+running (1m38.9s), 001/128 VUs, 49488 complete and 0 interrupted iterations
+telemetry   [  82% ] 001/128 VUs  1m39.0s/2m0s  500.00 iters/s
+
+running (1m39.9s), 000/128 VUs, 49988 complete and 0 interrupted iterations
+telemetry   [  83% ] 000/128 VUs  1m40.0s/2m0s  500.00 iters/s
+
+running (1m40.9s), 000/128 VUs, 50488 complete and 0 interrupted iterations
+telemetry   [  84% ] 000/128 VUs  1m41.0s/2m0s  500.00 iters/s
+
+running (1m41.9s), 001/128 VUs, 50988 complete and 0 interrupted iterations
+telemetry   [  85% ] 001/128 VUs  1m42.0s/2m0s  500.00 iters/s
+
+running (1m42.9s), 001/128 VUs, 51488 complete and 0 interrupted iterations
+telemetry   [  86% ] 001/128 VUs  1m43.0s/2m0s  500.00 iters/s
+
+running (1m43.9s), 001/128 VUs, 51988 complete and 0 interrupted iterations
+telemetry   [  87% ] 001/128 VUs  1m44.0s/2m0s  500.00 iters/s
+
+running (1m44.9s), 001/128 VUs, 52488 complete and 0 interrupted iterations
+telemetry   [  87% ] 001/128 VUs  1m45.0s/2m0s  500.00 iters/s
+
+running (1m45.9s), 001/128 VUs, 52988 complete and 0 interrupted iterations
+telemetry   [  88% ] 001/128 VUs  1m46.0s/2m0s  500.00 iters/s
+
+running (1m46.9s), 001/128 VUs, 53488 complete and 0 interrupted iterations
+telemetry   [  89% ] 001/128 VUs  1m47.0s/2m0s  500.00 iters/s
+
+running (1m47.8s), 001/128 VUs, 53988 complete and 0 interrupted iterations
+telemetry   [  90% ] 001/128 VUs  1m48.0s/2m0s  500.00 iters/s
+
+running (1m48.8s), 000/128 VUs, 54488 complete and 0 interrupted iterations
+telemetry   [  91% ] 000/128 VUs  1m49.0s/2m0s  500.00 iters/s
+
+running (1m49.8s), 000/128 VUs, 54988 complete and 0 interrupted iterations
+telemetry   [  92% ] 000/128 VUs  1m50.0s/2m0s  500.00 iters/s
+
+running (1m50.8s), 001/128 VUs, 55488 complete and 0 interrupted iterations
+telemetry   [  92% ] 001/128 VUs  1m51.0s/2m0s  500.00 iters/s
+
+running (1m51.8s), 001/128 VUs, 55988 complete and 0 interrupted iterations
+telemetry   [  93% ] 001/128 VUs  1m52.0s/2m0s  500.00 iters/s
+
+running (1m52.8s), 002/128 VUs, 56487 complete and 0 interrupted iterations
+telemetry   [  94% ] 002/128 VUs  1m53.0s/2m0s  500.00 iters/s
+
+running (1m53.8s), 001/128 VUs, 56988 complete and 0 interrupted iterations
+telemetry   [  95% ] 001/128 VUs  1m54.0s/2m0s  500.00 iters/s
+
+running (1m54.8s), 001/128 VUs, 57488 complete and 0 interrupted iterations
+telemetry   [  96% ] 001/128 VUs  1m55.0s/2m0s  500.00 iters/s
+
+running (1m55.8s), 001/128 VUs, 57988 complete and 0 interrupted iterations
+telemetry   [  97% ] 001/128 VUs  1m56.0s/2m0s  500.00 iters/s
+
+running (1m56.8s), 002/128 VUs, 58487 complete and 0 interrupted iterations
+telemetry   [  97% ] 002/128 VUs  1m57.0s/2m0s  500.00 iters/s
+
+running (1m57.8s), 000/128 VUs, 58988 complete and 0 interrupted iterations
+telemetry   [  98% ] 000/128 VUs  1m58.0s/2m0s  500.00 iters/s
+
+running (1m58.8s), 001/128 VUs, 59488 complete and 0 interrupted iterations
+telemetry   [  99% ] 001/128 VUs  1m59.0s/2m0s  500.00 iters/s
+
+running (1m59.8s), 001/128 VUs, 59988 complete and 0 interrupted iterations
+telemetry   [ 100% ] 001/128 VUs  2m00.0s/2m0s  500.00 iters/s
+
+     ✓ Ожидаемый HTTP-статус
+
+   ✓ checks.........................: 100.00% 60000 out of 60000
+     data_received..................: 28 MB   237 kB/s
+     data_sent......................: 7.7 MB  65 kB/s
+   ✓ dropped_iterations.............: 0       0/s
+     http_req_blocked...............: avg=27.99µs med=17.1µs p(95)=54.5µs p(99)=115.3µs max=20.61ms
+     http_req_connecting............: avg=3.66µs  med=0s     p(95)=0s     p(99)=0s      max=20.49ms
+   ✓ http_req_duration..............: avg=1.33ms  med=1.2ms  p(95)=2.16ms p(99)=3.61ms  max=29.89ms
+       { expected_response:true }...: avg=1.33ms  med=1.2ms  p(95)=2.16ms p(99)=3.61ms  max=29.89ms
+   ✓ http_req_failed................: 0.00%   0 out of 60000
+     http_req_receiving.............: avg=98.22µs med=69.3µs p(95)=234µs  p(99)=466.9µs max=8.98ms 
+     http_req_sending...............: avg=47.04µs med=42.2µs p(95)=92.4µs p(99)=183.3µs max=4.99ms 
+     http_req_tls_handshaking.......: avg=0s      med=0s     p(95)=0s     p(99)=0s      max=0s     
+     http_req_waiting...............: avg=1.19ms  med=1.07ms p(95)=1.91ms p(99)=3.28ms  max=29.69ms
+     http_reqs......................: 60000   500.564749/s
+     iteration_duration.............: avg=1.55ms  med=1.39ms p(95)=2.54ms p(99)=4.17ms  max=30.53ms
+     iterations.....................: 60000   500.564749/s
+     vus............................: 1       min=0              max=3  
+     vus_max........................: 128     min=128            max=128
+
+
+running (1m59.9s), 000/128 VUs, 60000 complete and 0 interrupted iterations
+telemetry ✓ [ 100% ] 000/128 VUs  2m0s  500.00 iters/s

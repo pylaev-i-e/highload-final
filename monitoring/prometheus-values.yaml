@@ -1,0 +1,36 @@
+alertmanager:
+  enabled: true
+prometheus-pushgateway:
+  enabled: false
+prometheus-node-exporter:
+  enabled: false
+kube-state-metrics:
+  enabled: true
+server:
+  persistentVolume:
+    enabled: false
+  retention: 1d
+serverFiles:
+  alerting_rules.yml:
+    groups:
+      - name: telemetry
+        rules:
+          - alert: TelemetryAnomalyBurst
+            expr: sum(increase(telemetry_anomalies_total[1m])) > 5
+            labels:
+              severity: warning
+            annotations:
+              summary: "Больше пяти аномальных событий за минуту"
+extraScrapeConfigs: |
+  - job_name: telemetry
+    scrape_interval: 5s
+    kubernetes_sd_configs:
+      - role: pod
+        namespaces:
+          names: [highload-final]
+    relabel_configs:
+      - source_labels: [__meta_kubernetes_pod_label_app, __meta_kubernetes_pod_container_port_name, __meta_kubernetes_pod_phase]
+        regex: telemetry;http;Running
+        action: keep
+      - source_labels: [__meta_kubernetes_pod_name]
+        target_label: pod

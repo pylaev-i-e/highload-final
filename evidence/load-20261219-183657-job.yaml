@@ -1,0 +1,76 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"batch/v1","kind":"Job","metadata":{"annotations":{},"name":"load-20261219-183657","namespace":"highload-final"},"spec":{"activeDeadlineSeconds":1200,"backoffLimit":0,"template":{"spec":{"automountServiceAccountToken":false,"containers":[{"args":["run","/test/test.js"],"env":[{"name":"RATE","value":"1000"},{"name":"DURATION","value":"3m"},{"name":"MODE","value":"write"},{"name":"BASE_URL","value":"http://ingress-nginx-controller.ingress-nginx.svc.cluster.local"}],"image":"grafana/k6:0.57.0","name":"k6","volumeMounts":[{"mountPath":"/test","name":"test"}]}],"restartPolicy":"Never","volumes":[{"configMap":{"name":"load-20261219-183657"},"name":"test"}]}}}}
+  creationTimestamp: "2026-12-19T15:36:57Z"
+  generation: 1
+  labels:
+    batch.kubernetes.io/controller-uid: 4a9df798-a217-49d6-8255-c6e707d12fc0
+    batch.kubernetes.io/job-name: load-20261219-183657
+    controller-uid: 4a9df798-a217-49d6-8255-c6e707d12fc0
+    job-name: load-20261219-183657
+  name: load-20261219-183657
+  namespace: highload-final
+  resourceVersion: "3345"
+  uid: 4a9df798-a217-49d6-8255-c6e707d12fc0
+spec:
+  activeDeadlineSeconds: 1200
+  backoffLimit: 0
+  completionMode: NonIndexed
+  completions: 1
+  manualSelector: false
+  parallelism: 1
+  podReplacementPolicy: TerminatingOrFailed
+  selector:
+    matchLabels:
+      batch.kubernetes.io/controller-uid: 4a9df798-a217-49d6-8255-c6e707d12fc0
+  suspend: false
+  template:
+    metadata:
+      labels:
+        batch.kubernetes.io/controller-uid: 4a9df798-a217-49d6-8255-c6e707d12fc0
+        batch.kubernetes.io/job-name: load-20261219-183657
+        controller-uid: 4a9df798-a217-49d6-8255-c6e707d12fc0
+        job-name: load-20261219-183657
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - args:
+        - run
+        - /test/test.js
+        env:
+        - name: RATE
+          value: "1000"
+        - name: DURATION
+          value: 3m
+        - name: MODE
+          value: write
+        - name: BASE_URL
+          value: http://ingress-nginx-controller.ingress-nginx.svc.cluster.local
+        image: grafana/k6:0.57.0
+        imagePullPolicy: IfNotPresent
+        name: k6
+        resources: {}
+        terminationMessagePath: /dev/termination-log
+        terminationMessagePolicy: File
+        volumeMounts:
+        - mountPath: /test
+          name: test
+      dnsPolicy: ClusterFirst
+      restartPolicy: Never
+      schedulerName: default-scheduler
+      securityContext: {}
+      terminationGracePeriodSeconds: 30
+      volumes:
+      - configMap:
+          defaultMode: 420
+          name: load-20261219-183657
+        name: test
+status:
+  active: 1
+  ready: 1
+  startTime: "2026-12-19T15:36:57Z"
+  terminating: 0
+  uncountedTerminatedPods: {}
